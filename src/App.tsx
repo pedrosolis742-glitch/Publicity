@@ -229,7 +229,7 @@ export default function App() {
                   <div className="relative group overflow-hidden rounded-2xl border border-[#ff9f3e]/30 shadow-xl bg-zinc-950">
                     <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent z-10 opacity-60"></div>
                     <img
-                      src="/src/assets/images/dona_carmen_sign_1781727303866.jpg"
+                      src="/images/dona_carmen_sign_1781727303866.jpg"
                       alt="Diseño Premium Letrero Doña Carmen Moda Femenina"
                       className="w-full h-auto aspect-[16/9] object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                       referrerPolicy="no-referrer"
@@ -394,7 +394,7 @@ export default function App() {
                 </div>
                 <div className="h-48 md:h-56 w-full overflow-hidden rounded-xl border border-zinc-100 shadow-inner relative">
                   <img
-                    src="/src/assets/images/publicidad_exterior_1781727006414.jpg"
+                    src="/images/publicidad_exterior_1781727006414.jpg"
                     alt="Publicidad Exterior Publi Pro"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                     referrerPolicy="no-referrer"
@@ -411,7 +411,7 @@ export default function App() {
                 </div>
                 <div className="h-48 md:h-56 w-full overflow-hidden rounded-xl border border-zinc-100 shadow-inner relative">
                   <img
-                    src="/src/assets/images/publicidad_interior_1781727020369.jpg"
+                    src="/images/publicidad_interior_1781727020369.jpg"
                     alt="Publicidad Interior Publi Pro"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                     referrerPolicy="no-referrer"
@@ -428,7 +428,7 @@ export default function App() {
                 </div>
                 <div className="h-48 md:h-56 w-full overflow-hidden rounded-xl border border-zinc-100 shadow-inner relative">
                   <img
-                    src="/src/assets/images/materiales_impresos_1781727032320.jpg"
+                    src="/images/materiales_impresos_1781727032320.jpg"
                     alt="Materiales Impresos Publi Pro"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                     referrerPolicy="no-referrer"
@@ -445,7 +445,7 @@ export default function App() {
                 </div>
                 <div className="h-48 md:h-56 w-full overflow-hidden rounded-xl border border-zinc-100 shadow-inner relative">
                   <img
-                    src="/src/assets/images/diseno_grafico_1781727045307.jpg"
+                    src="/images/diseno_grafico_1781727045307.jpg"
                     alt="Diseño y Asesoría Gráfica Publi Pro"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                     referrerPolicy="no-referrer"
@@ -634,7 +634,7 @@ export default function App() {
             <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8">
               <div className="w-24 h-24 rounded-full overflow-hidden border-4 border-white shadow-md bg-zinc-950 relative flex-shrink-0 group">
                 <img
-                  src="/src/assets/images/pedro_solis_thumbs_up_1781727708126.jpg"
+                  src="/images/pedro_solis_thumbs_up_1781727708126.jpg"
                   alt="Pedro Solis"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   referrerPolicy="no-referrer"
