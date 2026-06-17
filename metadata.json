@@ -1,0 +1,6 @@
+{
+  "name": "Publi Pro",
+  "description": "Página web moderna y responsiva de Publi Pro, con portal de administrador, informes estadísticos, sistema de seguridad con simulación de 2FA y recuperación de contraseña.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

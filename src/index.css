@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  --color-ink: #11151a;
+  --color-paper: #f7f4ec;
+  --color-paper-dark: #efeadd;
+  --color-night: #11151a;
+  --color-night-light: #1a2027;
+  --color-brick: #c2491f;
+  --color-brick-deep: #9c3815;
+  --color-amber-brand: #ff9f3e;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom gorgeous scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #11151a;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff9f3e;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c2491f;
+}
